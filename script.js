@@ -10,7 +10,7 @@ function sortear() {
     }
 
     else{
-        alert("O valor minimo está maior que o valor maximo")
+        alert("O valor minimo deve ser MENOR que o valor máximo")
     }
 
 }
